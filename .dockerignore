@@ -1,0 +1,6 @@
+.git
+.vercel
+dist
+README.md
+render.yaml
+vercel.json
